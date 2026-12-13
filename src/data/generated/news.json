@@ -1,16 +1,7 @@
 {
   "count": 17,
-  "generatedAt": "2026-12-13T04:42:50.700Z",
+  "generatedAt": "2026-12-13T21:58:51.482Z",
   "items": [
-    {
-      "id": "b2dee4ab3e82f159",
-      "matchedBy": "exact-full-name",
-      "publishedAt": "2026-07-07T11:01:02.000Z",
-      "source": "Analytics India Magazine",
-      "title": "Prof Balaraman Ravindran — AIM 100 — AIM",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPakV2MzNaVlc2eFdFLTc3aWRoT2RHWEVkMXRWUm02X0RfOS1TMXU4RHNMeHdWQ2d6d1RDOHRiX1ZnQmNqUVJXN3VDSUxRSEJlczRzNEF5OHh5T1JPVUR0R0JqdDJIZjRDTzhnOF9Kb0tuSkFOZS1fMm5uUVl5VXVtSU9Wd2RyZw?oc=5",
-      "verified": true
-    },
     {
       "id": "29ee05459416678f",
       "matchedBy": "exact-full-name",
@@ -24,7 +15,7 @@
       "id": "1a2f1041692b292b",
       "matchedBy": "short-name+institution",
       "publishedAt": "2026-02-24T08:00:00.000Z",
-      "source": "www.pib.gov.in",
+      "source": "Press Information Bureau",
       "title": "IIT Madras Prof. B. Ravindran Appointed to UN’s Independent International Scientific Panel on AI",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKOEtRdmQwR1pldTB5eWQwenJJSjkzUmhYMXZBSkxTOWxlWEFSbjM5UWZCcHYzcE5HUkFFYzlVN0padUhGTDVNOW1GV3dkaE5JYmdtdFg4Sm05YXRGNjRaQ0NLbXQ0WmNEVkRkTV9oMnlhR3ZEV2VLZ0hnYw?oc=5",
       "verified": true
@@ -33,7 +24,7 @@
       "id": "ffefd0c60eb01109",
       "matchedBy": "short-name+institution",
       "publishedAt": "2026-02-24T08:00:00.000Z",
-      "source": "analyticsindiamag.com",
+      "source": "Analytics India Magazine",
       "title": "IIT Madras Prof B Ravindran Appointed to UN Scientific Panel on AI",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM3VtdnVIc3pMeUtvR0VlVXcwVVZBeElHYUdLLXBpcmRncFJYbjFVeUVDWVN2dDhsNWp5WUJaTVgwY1hDci0ybUNjdVFFY2pBWXl2YUlCY3otbDlqWkg5V1h4Yl9HdkVLTU1wMWJ3cU03LUJqQ0w1QmdRY0JwV0lzR2RHU3BuVE5YMTVFYURuei1FZVhSYW5tZ080cEk3WkxUSjFxUDBjYw?oc=5",
       "verified": true
@@ -90,6 +81,15 @@
       "source": "Outlook Business",
       "title": "WATCH | Prof. Balaraman Ravindran Unpacks the AI Revolution",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZFIwN3hJbnBKM1Q2YUVuWjlXazh0MEVfS0pVYk14eGFnNzJ1dy0yRUNOOUwxblhtS3NiQWpYeXFDbDRLVjluOHZ5VDdGbHpIMk9TdE5YUkxxdnRCQU5SeW5fX0U2OERRQU40bmVsQzBTZUdJd0VTZEE4dUg0UUxMak90Qy1tdTA4YzZ4X0kwM1JHTk83eFFSVjdsONIBqAFBVV95cUxQRGJkVldha0E4QmpJMjdVTV9NMzAtODFlMm5KRWxQYThKVEl2MWxWdWNUZVNWYUxCZThJNTk4bS1jSTdfNl9NM20wQXZXQXZRbk5rN2I4XzBPS0ZDN3k4bXV4U1dibnlrdmxUMGYxNExVTENRS1Y1Q3U4Y1BFNFNsXy1TLWV5SWpHNjRtV3l2ZnFnV0Z0T0ZHZjhEQk1IOEphNFZNZFlMMkI?oc=5",
+      "verified": true
+    },
+    {
+      "id": "b2dee4ab3e82f159",
+      "matchedBy": "exact-full-name",
+      "publishedAt": "2025-07-03T07:00:00.000Z",
+      "source": "analyticsindiamag.com",
+      "title": "Prof Balaraman Ravindran, IIT Madras — AIM",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPakV2MzNaVlc2eFdFLTc3aWRoT2RHWEVkMXRWUm02X0RfOS1TMXU4RHNMeHdWQ2d6d1RDOHRiX1ZnQmNqUVJXN3VDSUxRSEJlczRzNEF5OHh5T1JPVUR0R0JqdDJIZjRDTzhnOF9Kb0tuSkFOZS1fMm5uUVl5VXVtSU9Wd2RyZw?oc=5",
       "verified": true
     },
     {

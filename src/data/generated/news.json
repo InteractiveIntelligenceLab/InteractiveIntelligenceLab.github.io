@@ -1,6 +1,6 @@
 {
   "count": 17,
-  "generatedAt": "2027-01-02T06:50:58.000Z",
+  "generatedAt": "2027-01-02T18:36:51.260Z",
   "items": [
     {
       "id": "29ee05459416678f",
@@ -84,15 +84,6 @@
       "verified": true
     },
     {
-      "id": "b2dee4ab3e82f159",
-      "matchedBy": "exact-full-name",
-      "publishedAt": "2025-07-03T07:00:00.000Z",
-      "source": "analyticsindiamag.com",
-      "title": "Prof Balaraman Ravindran, IIT Madras — AIM",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPakV2MzNaVlc2eFdFLTc3aWRoT2RHWEVkMXRWUm02X0RfOS1TMXU4RHNMeHdWQ2d6d1RDOHRiX1ZnQmNqUVJXN3VDSUxRSEJlczRzNEF5OHh5T1JPVUR0R0JqdDJIZjRDTzhnOF9Kb0tuSkFOZS1fMm5uUVl5VXVtSU9Wd2RyZw?oc=5",
-      "verified": true
-    },
-    {
       "id": "72990419c678ab0e",
       "matchedBy": "short-name+institution",
       "publishedAt": "2025-06-10T07:00:00.000Z",
@@ -108,6 +99,15 @@
       "source": "YouTube",
       "title": "How IIT Madras is Producing India’s Top AI Minds ft. Balaraman Ravindran | Tech Talks",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5uak5kdmdZeVA2RENuUVZTVVJwXzUzZGkzblRpZ2JmcUdVYVR4MVE1VFNSRklGXzI3RGVaVVkxMzZobXcxeXNZUzVack1DZWJCeUFTUHB6RFpvdnBoUlE?oc=5",
+      "verified": true
+    },
+    {
+      "id": "b2dee4ab3e82f159",
+      "matchedBy": "exact-full-name",
+      "publishedAt": "2025-03-07T08:00:00.000Z",
+      "source": "analyticsindiamag.com",
+      "title": "Prof Balaraman Ravindran, IIT Madras — AIM",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPakV2MzNaVlc2eFdFLTc3aWRoT2RHWEVkMXRWUm02X0RfOS1TMXU4RHNMeHdWQ2d6d1RDOHRiX1ZnQmNqUVJXN3VDSUxRSEJlczRzNEF5OHh5T1JPVUR0R0JqdDJIZjRDTzhnOF9Kb0tuSkFOZS1fMm5uUVl5VXVtSU9Wd2RyZw?oc=5",
       "verified": true
     },
     {
